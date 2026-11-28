@@ -42,4 +42,7 @@ INSERT INTO Reservations VALUES('98234-029384','joecrotty','2008-10-11'),('9823-
 INSERT INTO Feedback(Username,Rating,Comment,Response) VALUES
 ('tommy100',4,'Search was hard to use on my phone.','Fixed: the search form now stacks on small screens.'),
 ('joecrotty',5,'Would like to see how many books are still free.','Done: every result now shows Available or Reserved.'),
-('alanjmckenna',3,'Some book details look out of date.','In progress: the catalogue is reviewed each term.');
+('alanjmckenna',3,'Some book details look out of date.','In progress: the catalogue is reviewed each term.'),
+('tommy100',5,'The AI librarian found a good book straight away.','Kept: Page also shows whether each book is available.'),
+('joecrotty',4,'The reservations list is clear. Please add due dates.','Planned: due dates will be added in the next review.'),
+('alanjmckenna',5,'Love the notebook-style design.','Thank you: the design stays as it is.');

@@ -1,7 +1,7 @@
 </main><footer>
   <div style="font-weight: 600; color: #f7eed7;"><?=SITE_NAME?> · Classical & Contemporary Book Reservations</div>
   <div style="margin-top: 6px;"><a href="feedback.php">Stage 7 Evaluation & Continuous Feedback</a> · <a href="search.php">Search Catalogue</a> · <a href="my.php">My Reservations</a></div>
-  <div class="footer-freshness">📅 Catalogue verified & updated: <?=date('d-M-Y')?> · Web Life Cycle: Stage 7 Evaluation & Evolution Active</div>
+  <div class="footer-freshness">📅 Catalogue shown live as of <?=date('d-M-Y')?> · Web Life Cycle: Stage 7 Evaluation & Evolution Active</div>
 </footer>
 <?php if(user()){?>
 <button id="cb" aria-label="Open AI librarian">🦉 Ask Page · AI</button>

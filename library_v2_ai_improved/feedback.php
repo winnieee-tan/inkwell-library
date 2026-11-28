@@ -7,9 +7,9 @@ if($_SERVER['REQUEST_METHOD']==='POST'){chk();$r=(int)($_POST['rating']??0);
 $st=$pdo->query("SELECT COUNT(*) n,AVG(Rating) a FROM Feedback")->fetch();
 $dist=$pdo->query("SELECT Rating,COUNT(*) FROM Feedback GROUP BY Rating")->fetchAll(PDO::FETCH_KEY_PAIR);
 $total = (int)($st['n'] ?? 0);
-$avg = $total > 0 ? round((float)$st['a'], 1) : 5.0;
+$avg = $total > 0 ? round((float)$st['a'], 1) : '-';
 $high_sat = (($dist[5] ?? 0) + ($dist[4] ?? 0));
-$sat_pct = $total > 0 ? round(($high_sat / $total) * 100) : 100;
+$sat_pct = $total > 0 ? round(($high_sat / $total) * 100) : null;
 
 $title='Feedback';require 'header.php';?>
 <h1>Stage 7: Evaluate and improve the library site</h1>
@@ -52,15 +52,29 @@ $title='Feedback';require 'header.php';?>
   <!-- Redesign Assessment Decision (Stage 7 Core) -->
   <div class="stat-card">
     <h3 style="margin-top:0;">Stage 7: Redesign & Freshness Check</h3>
+    <?php if($sat_pct===null): ?>
+    <div style="background: #f1ead8; border: 1px solid #d8cdb6; border-radius: 6px; padding: 14px; margin-bottom: 14px;">
+      <strong>No feedback yet.</strong>
+      <p style="margin: 4px 0 0; font-size: 0.9rem;">The redesign decision will appear after the first member rating.</p>
+    </div>
+    <?php elseif($sat_pct >= 80): ?>
     <div style="background: #e9f5e6; border: 1px solid #cce8c5; border-radius: 6px; padding: 14px; margin-bottom: 14px;">
-      <strong style="color: #1e5a26;">✅ Redesign Assessment Verdict:</strong>
+      <strong style="color: #1e5a26;">Redesign assessment: no full redesign needed.</strong>
       <p style="margin: 4px 0 0; font-size: 0.9rem; color: #234c28;">
-        High satisfaction rate is <strong><?=$sat_pct?>%</strong> (above 80% benchmark). The vintage bookshop visual identity and AI features meet user expectations; <strong>no full overhaul redesign is currently required</strong>. Continuing agile micro-iterations.
+        <strong><?=$sat_pct?>%</strong> of members rate the site 4 or 5 stars (benchmark 80%). Continue with small, regular improvements.
       </p>
     </div>
+    <?php else: ?>
+    <div style="background: #fbeed6; border: 1px solid #e6c88c; border-radius: 6px; padding: 14px; margin-bottom: 14px;">
+      <strong style="color: #7a4a05;">Redesign assessment: review needed.</strong>
+      <p style="margin: 4px 0 0; font-size: 0.9rem; color: #5c3a05;">
+        Only <strong><?=$sat_pct?>%</strong> of members rate the site 4 or 5 stars (benchmark 80%). Plan a redesign review using the comments below.
+      </p>
+    </div>
+    <?php endif; ?>
     <div style="font-size: 0.88rem; color: var(--muted); line-height: 1.5;">
       <strong>📅 Content Freshness Check:</strong><br>
-      Catalogue and reservation status last audited on <code><?=date('d-M-Y')?></code>. Inventory is synced atomically on each reservation.
+      Catalogue and reservation status shown live as of <code><?=date('d-M-Y')?></code>. Inventory is synced atomically on each reservation.
     </div>
   </div>
 </div>
