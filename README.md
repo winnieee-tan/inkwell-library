@@ -1,4 +1,4 @@
-# 📚 Inkwell Library
+# Inkwell Library
 
 > **Web Development Assignment — Academic Year 2026**  
 > **Institution**: Technological University Dublin (TU Dublin)  
@@ -9,7 +9,7 @@
 
 ---
 
-## 🏛️ Two-Version Submission Overview
+## Two-Version Submission Overview
 
 In strict compliance with the coursework assessment requirements, this repository contains **two complete versions** of the web application along with comprehensive 43-page formal documentation:
 
@@ -28,7 +28,7 @@ In strict compliance with the coursework assessment requirements, this repositor
 
 ---
 
-## 🌐 Quick Access URLs (Local Environment)
+## Quick Access URLs (Local Environment)
 
 When running Apache on port 80 via XAMPP:
 
@@ -41,7 +41,7 @@ When running Apache on port 80 via XAMPP:
 
 ---
 
-## 📊 Side-by-Side Version Comparison Matrix
+## Side-by-Side Version Comparison Matrix
 
 | Feature / Criteria | Version 1: `library_v1_basic` | Version 2: `library_v2_ai_improved` | Assignment Weighting |
 | :--- | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ When running Apache on port 80 via XAMPP:
 
 ---
 
-## 🔑 Pre-Seeded Demonstration Accounts
+## Pre-Seeded Demonstration Accounts
 
 Both Version 1 and Version 2 connect to the **same unified `library` database**. You can log into either version using these accounts:
 
@@ -70,7 +70,7 @@ Both Version 1 and Version 2 connect to the **same unified `library` database**.
 
 ---
 
-## 🛠️ Installation & Setup Instructions
+## Installation & Setup Instructions
 
 1. **Start XAMPP**:
    * Open the **XAMPP Control Panel**.
@@ -96,7 +96,7 @@ Both Version 1 and Version 2 connect to the **same unified `library` database**.
 
 ---
 
-## 🗄️ Database Architecture
+## Database Architecture
 
 The schema strictly matches the assignment's relational specifications:
 
@@ -138,7 +138,7 @@ The schema strictly matches the assignment's relational specifications:
 
 ---
 
-## 🤖 Local Rule-Based AI Engine (Version 2)
+## Local Rule-Based AI Engine (Version 2)
 
 To satisfy the **15% AI enhancement** requirement without requiring expensive, external, or rate-limited API keys, Version 2 implements a sophisticated, offline rule-based natural language processing engine (`ai.php` and `chat.php`):
 
@@ -155,7 +155,7 @@ To satisfy the **15% AI enhancement** requirement without requiring expensive, e
 
 ---
 
-## 🔄 Web Life Cycle Stage 7 (Evaluation & Improvement)
+## Web Life Cycle Stage 7 (Evaluation & Improvement)
 
 Stage 7 of the Web Development Life Cycle focuses on **evaluating website performance, measuring reader satisfaction, and determining whether a major redesign is warranted**:
 
@@ -170,7 +170,7 @@ Stage 7 of the Web Development Life Cycle focuses on **evaluating website perfor
 
 ---
 
-## 📁 Repository Directory Structure
+## Repository Directory Structure
 
 ```text
 inkwell-library/
@@ -223,6 +223,6 @@ inkwell-library/
 
 ---
 
-## 📜 Academic Integrity Statement
+## Academic Integrity Statement
 
 This coursework submission represents the original work of **Winnie Tan (Student ID: A00048023)** for the Web Development module at Technological University Dublin. In accordance with university AI usage policies, the AI tool Claude (Anthropic) was employed transparently as an assistive agent to enhance CSS styling, responsive layout, and documentation. All business logic, concurrency control, and database interactions were thoroughly verified and tested locally.
