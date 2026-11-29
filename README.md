@@ -3,7 +3,7 @@
 > **Student:** Winnie Tan  
 > **Institution:** Technological University Dublin (TU Dublin)  
 > **Course:** BSc in Data Science and Artificial Intelligence  
-> **Module:** CMPU2022 – Web Development 2 
+> **Module:** CMPU2022 – Web Development 2
 > **Lecturer:** Dr Cindy Liu
 
 ---
