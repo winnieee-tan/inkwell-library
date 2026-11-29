@@ -1,11 +1,10 @@
 # Inkwell Library
 
-> **Web Development Assignment — Academic Year 2026**  
+> **Student**: Winnie Tan
 > **Institution**: Technological University Dublin (TU Dublin)  
-> **Student Name**: Winnie Tan  
-> **Student ID**: A00048023  
-> **Submission Deadline**: 4 December 2026, 9:00 AM  
-> **Tech Stack**: Raw PHP 8.x + MySQL / MariaDB + Vanilla CSS3 & ES6 + Local Rule-Based AI Engine  
+> **Course**: BSc in Data Science and Artificial Intelligence
+> **Module**: CMPU2022- Web Development 2
+> **Lecturer**: Dr Cindy Liu
 
 ---
 
