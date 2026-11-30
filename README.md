@@ -224,4 +224,4 @@ inkwell-library/
 
 ## Academic Integrity Statement
 
-This coursework submission represents the original work of **Winnie Tan (Student ID: A00048023)** for the Web Development module at Technological University Dublin. In accordance with university AI usage policies, the AI tool Claude (Anthropic) was employed transparently as an assistive agent to enhance CSS styling, responsive layout, and documentation. All business logic, concurrency control, and database interactions were thoroughly verified and tested locally.
+This coursework submission represents the original work of **Winnie Tan** for the Web Development module at Technological University Dublin. In accordance with university AI usage policies, the AI tool Claude (Anthropic) was employed transparently as an assistive agent to enhance CSS styling, responsive layout, and documentation. All business logic, concurrency control, and database interactions were thoroughly verified and tested locally.
